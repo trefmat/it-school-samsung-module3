@@ -1,0 +1,36 @@
+## JVM / Gradle
+.gradle/
+build/
+**/build/
+*.class
+hs_err_pid*
+
+## Android SDK local config
+local.properties
+
+## IntelliJ IDEA / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+## Android generated files
+android/gen/
+android/out/
+android/libs/armeabi-v7a/
+android/libs/arm64-v8a/
+android/libs/x86/
+android/libs/x86_64/
+com_crashlytics_export_strings.xml
+
+## Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+## OS files
+.DS_Store
+Thumbs.db
